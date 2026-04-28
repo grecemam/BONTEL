@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="main-menu">
+                <ul class="main-menu-all">
+                    <li class="main-menu-logo"><img class="main-menu-logo-img" src="img/hello/logo.svg" alt="logoHome"></li>
+                    <li class="main-menu-item"><a class="main-menu-link" href="#">8 (800) 30-10-112</a></li>
+                    <li class="main-menu-item"><a class="main-menu-link" href="#">/ интернет-магазин</a></li>
+                    <div id="burger" class="main-menu-burger">
+                        <a class="burger-icon"><img src="img/hello/burger.svg" alt="burger"></a>
+                    </div>
+                </ul>
+            </nav>
+            <div class="main-content">
+                <h1 class="main-content-title">Газовые системы пожаротушения</h1>
+                <div class="main-content-actions">
+                    <div class="main-content-actions-left">
+                        <button class="main-content-actions-left-button">
+                            <a href="#"><p class="main-content-actions-left-button-btn">Купить</p></a>
+                        </button>
+                        <p class="main-content-actions-left-text-service">Техническое обслуживание</p>
+                    </div>
+                    <div class="main-content-actions-right">
+                        <img src="img/hello/To-Left.png" alt="left arrow" class="main-content-actions-right-arrow-left" onclick="moveLeft()">
+                        <div class="main-content-actions-right-into">
+                            <img src="img/hello/img-sl-1.svg" alt="" class="main-content-actions-right-into-img">
+                            <img src="img/hello/img-sl-2.svg" alt="" class="main-content-actions-right-into-img active">
+                            <img src="img/hello/img-sl-3.svg" alt="" class="main-content-actions-right-into-img">
+                            <img src="img/hello/img-sl-4.svg" alt="" class="main-content-actions-right-into-img">
+                        </div>
+                        <img src="img/hello/To-Right.png" alt="right arrow" class="main-content-actions-right-arrow-right" onclick="moveRight()">
+                    </div>
+                    <div class="text-below-carousel">
+                        <p>Автоматическая установка пожаротушения МГП</p>
+                    </div>
+                    <script src="js/carusel.js"></script>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div id="popup"> 
+        <div class="container">
+            <div class="background-image"></div>
+            <nav class="pop-main-menu">
+                <div class="pop-main-menu-all">
+                    <li class="pop-main-menu-logo"><a href="../first-page/index.html"><img class="pop-main-menu-logo-img" src="../menu/img/logo.svg" alt="logoHome"></a></li>
+                    <pre class="pop-main-menu-item1"><a class="pop-main-menu-link1" href="#">8 (800) 30-10-112</a></pre>
+                    <pre class="pop-main-menu-item2"><a class="pop-main-menu-link2" href="#">/ интернет-магазин</a></pre>
+                    <div id="close-menu"><img src="../menu/img/close.svg" class="pop-main-menu-close" alt="close"></div>
+                </div>
+            </nav>
+        </div>
+        <div class="application">
+            <h2 class="application-title">Оставить заявку</h2>
+            <div class="input-container">
+                <input type="text" class="input" placeholder="Ваше имя*">
+                <input type="text" class="input" placeholder="E-mail*">
+                <input type="email" class="input" placeholder="+7(999) 000 00 00*">
+                <input type="tel" class="input" placeholder="Сообщение*">
+            </div>
+            <div class="bottom-check">
+                <input class="bottom-check" type="checkbox" name="" id="">
+                <p class="bottom-check-text">Даю согласие на обработку <u>персональных данных</u></p>
+            </div>
+            <button class="bottom-button">
+                <a href=""><p class="bottom-button-btn">Отправить</p></a>
+            </button>
+        </div>
+        <div class="menu-column">
+            <a class="menu-link" href="../second-page/second-page.html"><p>Газовая установка пожаротушения ZETA</p></a>
+            <a class="menu-link" href="../third-page/third-page.html"><p>Автоматические установки пожаротушения <br>(МГП)</p></a>
+            <a class="menu-link" href="#"><p>Средство газового пожаротушения</p></a>
+            <a class="menu-link" href="#"><p>Модуль газового пожаротушения подвесной</p></a>
+        </div>
+        <div class="contact_menu">
+            <p class="address">г. Щелково, Московская область, Фряновское шоссе, д. 1, Торговый центр "GRAND PLAZA"</p>
+            <p class="TimeAndContact">Время работы: <br>пн.-пт. 09:00-18:00 <u><b>zapros@bontel.ru</b></u></p>
+        </div>
+    </div>
+    <script src="../menu/js/menu.js">
+    </script>
+    <section class="economy">
+        <div class="container">
+            <div class="economy-block">
+                <h2 class="economy-block-title">Экономия при применении продукции BONTEL до 60%</h2>
+
+                <div class="economy-block-card-container">
+
+                    <div class="economy-block-card">
+                        <img src="img/economy/icon1.svg" alt="" class="economy-block-card-icon">
+                        <p class="economy-block-card-title">Технологические помещения</p>
+    
+                        <div class="economy-block-card-list">
+                            <div class="economy-block-card-list-content">
+                                <img src="img/economy/1.svg" alt="" class="economy-block-card-list-content-img">
+                                <p class="economy-block-card-list-content-text">герметизацию помещений</p>
+                            </div>
+                            <div class="economy-block-card-list-content">
+                                <img src="img/economy/2.svg" alt="" class="economy-block-card-list-content-img">
+                                <p class="economy-block-card-list-content-text">системы газоудаления</p>
+                            </div>
+                            <div class="economy-block-card-list-content">
+                                <img src="img/economy/3.svg" alt="" class="economy-block-card-list-content-img">
+                                <p class="economy-block-card-list-content-text">монтаж громоздких трубопроводных конструкций</p>
+                            </div>
+                            <div class="economy-block-card-list-content">
+                                <img src="img/economy/4.svg" alt="" class="economy-block-card-list-content-img">
+                                <p class="economy-block-card-list-content-text">последующее, дорогостоящее тех. обслуживание.</p>
+                            </div>
+                        </div>
+    
+                        <p class="economy-block-card-text">Экономия средств <span class="economy-block-card-text-special">до 60 %</span> </p>
+                        
+                    </div>
+    
+                    <div class="economy-block-card">
+                        <img src="img/economy/icon 2.svg" alt="" class="economy-block-card-icon">
+                        <p class="economy-block-card-title">Общественные здания</p>
+    
+                        <div class="economy-block-card-list ">
+                            <div class="economy-block-card-list-content">
+                                <img src="img/economy/1.svg" alt="" class="economy-block-card-list-content-img">
+                                <p class="economy-block-card-list-content-text">насосные станции</p>
+                            </div>
+                            <div class="economy-block-card-list-content">
+                                <img src="img/economy/2.svg" alt="" class="economy-block-card-list-content-img">
+                                <p class="economy-block-card-list-content-text">монтаж громоздких трубопроводных конструкций</p>
+                            </div>
+                            <div class="economy-block-card-list-content">
+                                <img src="img/economy/3.svg" alt="" class="economy-block-card-list-content-img">
+                                <p class="economy-block-card-list-content-text">систему утилизации воды</p>
+                            </div>
+                        </div>
+    
+                        <p class="economy-block-card-subtext">Экономия средств <span class="economy-block-card-subtext-special">до 60 %</span> </p>
+                        
+                    </div>
+    
+                    <div class="economy-block-card">
+                        <img src="img/economy/icon 3.png" alt="" class="economy-block-card-icon">
+                        <p class="economy-block-card-title">Промышленные здания</p>
+    
+                        <div class="economy-block-card-list">
+                            <div class="economy-block-card-list-content">
+                                <img src="img/economy/1.svg" alt="" class="economy-block-card-list-content-img">
+                                <p class="economy-block-card-list-content-text">насосные станции</p>
+                            </div>
+                            <div class="economy-block-card-list-content">
+                                <img src="img/economy/2.svg" alt="" class="economy-block-card-list-content-img">
+                                <p class="economy-block-card-list-content-text">трубопроводные конструкции</p>
+                            </div>
+                            <div class="economy-block-card-list-content">
+                                <img src="img/economy/3.svg" alt="" class="economy-block-card-list-content-img">
+                                <p class="economy-block-card-list-content-text">резервуары пожаротушения</p>
+                            </div>
+                            <div class="economy-block-card-list-content">
+                                <img src="img/economy/4.svg" alt="" class="economy-block-card-list-content-img">
+                                <p class="economy-block-card-list-content-text">систему утилизации воды</p>
+                            </div>
+                        </div>
+    
+                        <p class="economy-block-card-subsubtext">Экономия средств <span class="economy-block-card-subsubtext-special">до 60 %</span> </p>
+                        
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="efficiency">
+        <div class="container">
+            <div class="efficiency-block">
+                <div class="efficiency-block-title">Техническая эффективность</div>
+
+
+                <div class="efficiency-block-card-container">
+                    
+                    <div class="efficiency-block-card">
+                        <img src="img/efficiency/icon 1.svg" alt="" class="efficiency-block-card-img">
+                        <p class="efficiency-block-card-text">простота монтажа <br>и обслуживания</p>
+                    </div>
+    
+                    <div class="efficiency-block-card">
+                        <img src="img/efficiency/icon 2.svg" alt="" class="efficiency-block-card-img">
+                        <p class="efficiency-block-card-text">гарантированная работа установок</p>
+                    </div>
+    
+                    <div class="efficiency-block-card">
+                        <img src="img/efficiency/icon 3.svg" alt="" class="efficiency-block-card-img">
+                        <p class="efficiency-block-card-text">не требует частого тех. обслуживания</p>
+                    </div>
+    
+                    <div class="efficiency-block-card">
+                        <img src="img/efficiency/icon 4.svg" alt="" class="efficiency-block-card-img">
+                        <p class="efficiency-block-card-text">развитая <br>дилерская сеть</p>
+                    </div>
+    
+                    <div class="efficiency-block-card">
+                        <img src="img/efficiency/icon 5.svg" alt="" class="efficiency-block-card-img">
+                        <p class="efficiency-block-card-text">долгий срок эксплуатации</p>
+                    </div>
+    
+                    <div class="efficiency-block-card">
+                        <img src="img/efficiency/icon 6.svg" alt="" class="efficiency-block-card-img">
+                        <p class="efficiency-block-card-text">высочайшее качество материалов</p>
+                    </div>
+                </div>
+
+                <div class="efficiency-block-bottom">
+                    <pre class="efficiency-block-bottom-text">Использование продукции BONTEL приводит к снижению материальных и прочих расходов на <br>приобретение и монтаж систем противопожарной защиты и их последующее техническое обслуживание.</pre>
+
+                        <div class="efficiency-block-bottom-click">
+                            <img src="img/efficiency/youtube.png" alt="" class="efficiency-block-bottom-click-img">
+                            <pre class="efficiency-block-bottom-click-text">Смотреть видео</pre>
+                        </div>
+                </div>
+
+                
+                
+            </div>
+
+            
+        </div>
+    </section>
+
+    <section class="demonstration">
+        <div class="container">
+            <div class="demonstration-block">
+                <h2 class="demonstration-block-title">Демонстрация работы</h2>
+                <div class="demonstration-block-card-container">
+                    <a href="https://www.youtube.com/watch?v=syZPN_ZcquA" target="_blank">
+                    <div class="demonstration-block-card first">
+                        <img src="img/demonstration/youtube.png" alt="" class="demonstration-block-card-icon">
+                        <p class="demonstration-block-card-text">Как защитить сервер от возгорания?</p>
+                        <p class="demonstration-block-card-description">
+                            В этом видео мы разбираемся, как защитить пространство серверного шкафа от возгорания и как работает модуль газового пожаротушения (МГП).
+                        </p>
+                    </div>
+                    </a>
+                    <a href="https://www.youtube.com/watch?v=FnL8It12xAQ" target="_blank">
+                    <div class="demonstration-block-card second">
+                        <img src="img/demonstration/youtube.png" alt="" class="demonstration-block-card-icon">
+                        <p class="demonstration-block-card-text">Зачем модуль газового пожаротушения водителю?</p>
+                        <p class="demonstration-block-card-description">
+                            В этом ролике мы показываем как работает модуль газового пожаротушения в подкапотном пространстве автомобиля.
+                        </p>
+                    </div>
+                    </a>
+                    <a href="https://www.youtube.com/watch?v=cP8la01xFWs" target="_blank">
+                    <div class="demonstration-block-card third">
+                        <img src="img/demonstration/youtube.png" alt="" class="demonstration-block-card-icon">
+                        <p class="demonstration-block-card-text">Как избежать возгорания проводки?</p>
+                        <p class="demonstration-block-card-description">
+                            В этом видеоролике мы показываем эффективность работы средства газового пожаротушения BONTEL (СГП) в пространстве бытового электрощитка.
+                        </p>
+                    </div>
+                    </a>
+                    <a href="https://www.youtube.com/watch?v=DxtmaW4cVz8" target="_blank">
+                    <div class="demonstration-block-card fourth">
+                        <img src="img/demonstration/youtube.png" alt="" class="demonstration-block-card-icon">
+                        <p class="demonstration-block-card-text">Как защитить парковку от возгорания?</p>
+                        <p class="demonstration-block-card-description">
+                            В этом видео мы демонстрируем скорость срабатывания МГПП в помещении при возникновении возгорания.
+                        </p>
+                    </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <section class="maintenance">
+        <div class="container">
+            <div class="maintenance-block">
+                <h2 class="maintenance-block-title">Техническое обслуживание</h2>
+                <p class="maintenance-block-text">Cертифицированные специалисты ГК «БОНТЕЛ» готовы перезарядить, заправить после срабатывания и отремонтировать противопожарные устройства, а также заменить комплектующие, сделать плановое переосвидетельствование и продлить срок службы огнетушителей.<br><br>
+                    Перезарядка оборудования BONTEL должна выполняться только у авторизованных компаний, поскольку ОТВ BONTEL является продуктом компании и его нельзя приобрести у других СТО. Если вам требуется перезарядка, оставьте заявку ниже, и мы свяжемся с вами, чтобы подобрать ближайший пункт технического обслуживания продукции BONTEL.  
+                    </p>
+
+                    <div class="maintenance-block-application">
+                        <p class="maintenance-block-application-title">Оставить заявку</p>
+                        <p class="maintenance-block-application-subtitle">Оставьте заявку на заказ оборудования
+                        или техническое обслуживание, менеджер свяжется с вами в ближайшее время</p>
+
+                        <div class="maintenance-block-application-entry">
+                            <input class="maintenance-block-application-entry-text" type="text" name="" id="" placeholder="Ваше имя*">
+                            <input class="maintenance-block-application-entry-tel" type="tel" name="" id="" placeholder="+7(999) 000 00 00*">
+                            <input class="maintenance-block-application-entry-email" type="email" name="" id="" placeholder="E-mail*">
+                            <input class="maintenance-block-application-entry-text" type="text" value="" placeholder="Сообщение*">
+                        </div>
+
+                        <div class="maintenance-block-application-bottom">
+                            <div class="maintenance-block-application-bottom-check">
+                                <input class="maintenance-block-application-bottom-check-checkbox" type="checkbox" name="" id="">
+                                <pre class="maintenance-block-application-bottom-check-text">Даю согласие на обработку <span class="maintenance-block-application-bottom-check-text-special">персональных данных</span></pre>
+                            </div>
+                            <button class="maintenance-block-application-bottom-button">
+                                <a href=""><p class="maintenance-block-application-bottom-button-btn">Отправить</p></a>
+                            </button>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-block">
+                <div class="footer-block-top">
+                    <img src="img/footer/logo.svg" alt="" class="footer-block-top-logo">
+                    <p class="footer-block-top-time">Время работы:<br> пн.-пт. 09:00-18:00</p>
+                    <p class="footer-block-top-addres">г. Щелково, Московская область, Фряновское шоссе, д. 1,
+                    Торговый центр "GRAND PLAZA"</p>
+                    <a href="tel:+7(499) 322-21-12" class="contact-link"> 
+                        <p class="footer-block-top-contact">+7(499) 322-21-12 <a href="mailto:zapros@bontel.ru" class="contact-link">zapros@bontel.ru</a></p>
+                    </a>
+                </div>
+
+                <div class="footer-block-bottom">
+                    <pre class="footer-block-bottom-text">Продолжая использовать наш сайт, вы даете согласие на обработку файлов Cookies и других пользовательских данных, в соответствии c <span class="footer-block-bottom-text-special"><a href="https://logisthub.ru/policy" class="contact-link" target="_blank">Политикой конфиденциальности.</a></span> </pre>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
